@@ -1,6 +1,6 @@
 # 清大學生出國開會：補助申請到核銷（Claude skill）
 
-作者：張雅晴（Ya-Ching Chang）｜v1.1｜2026/12/31
+作者：張雅晴（Ya-Ching Chang）｜v1.2｜2026/12/31｜授權：[CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.zh-hant)（註明出處、不可商業使用）
 
 這個 skill 帶你走完清大學生出國開會的行政流程：找補助、出國前申請、回國寫報告、核銷。內容整理自學生實際走過的流程，加上各處室公開的規定，是 2026 年的版本。
 
@@ -110,12 +110,22 @@
 - 身分證字號、護照號碼、電話、地址請自己填，不要貼進對話。
 - 把自己的檔案分享給別人之前，先拿掉姓名、計畫編號、金額和收據。
 
-## 作者與轉載
+## 作者、轉載與授權
 
 作者：張雅晴（Ya-Ching Chang）
 
-歡迎分享給需要的人。**如轉載請註明出處**，可以直接用這一行：
+歡迎分享給需要的人。**如轉載請註明出處，不可以商業使用。**
 
-> 張雅晴（2026）。清大學生出國開會：補助申請到核銷（Claude skill）。https://github.com/YCC0601/nthu-conference-travel-grant
+本專案採用[創用 CC 姓名標示－非商業性 4.0 國際授權（CC BY-NC 4.0）](https://creativecommons.org/licenses/by-nc/4.0/deed.zh-hant)，全文在 [LICENSE](LICENSE)：
+
+- **可以**：分享、轉載、修改成適合自己系所的版本。
+- **要做到**：註明作者和出處、附上授權連結；有修改的話要說明改過。
+- **不可以**：商業使用，例如拿去販售，或放進付費的課程、服務。
+
+連結到的各處室表單和辦法屬於原單位，不在這個授權範圍內。
+
+出處可以直接用這一行：
+
+> 張雅晴（2026）。清大學生出國開會：補助申請到核銷（Claude skill）。https://github.com/YCC0601/nthu-conference-travel-grant ，CC BY-NC 4.0
 
 規定有更新或內容有錯，歡迎到 [Issues](https://github.com/YCC0601/nthu-conference-travel-grant/issues) 留言。留言是公開的，請不要貼個人資料、計畫編號或收據。
